@@ -1,0 +1,110 @@
+{
+  "updatedAt": "2026-12-27",
+  "github": {
+    "publicRepos": 27,
+    "languages": [
+      {
+        "name": "Java",
+        "repos": 8
+      },
+      {
+        "name": "HTML",
+        "repos": 5
+      },
+      {
+        "name": "JavaScript",
+        "repos": 3
+      },
+      {
+        "name": "Kotlin",
+        "repos": 2
+      },
+      {
+        "name": "CSS",
+        "repos": 1
+      },
+      {
+        "name": "SCSS",
+        "repos": 1
+      },
+      {
+        "name": "Dart",
+        "repos": 1
+      }
+    ],
+    "recent": [
+      {
+        "name": "leetcode-solutions",
+        "detail": "Daily Java DSA practice — 55 commits in Dec 2026",
+        "when": "Dec 27, 2026",
+        "lang": "Java",
+        "url": "https://github.com/Subha035/leetcode-solutions"
+      },
+      {
+        "name": "smartdocs-invoice-verifier",
+        "detail": "Gemini extraction + deterministic invoice verification",
+        "when": "Dec 19, 2026",
+        "lang": "Java · TypeScript",
+        "url": "https://github.com/Subha035/smartdocs-invoice-verifier"
+      },
+      {
+        "name": "neetcode-submissions",
+        "detail": "NeetCode problem submissions",
+        "when": "Dec 2, 2026",
+        "lang": "Java",
+        "url": "https://github.com/Subha035/neetcode-submissions"
+      },
+      {
+        "name": "System_Design",
+        "detail": "System-design notes and implementations",
+        "when": "Oct 7, 2026",
+        "lang": "Java",
+        "url": "https://github.com/Subha035/System_Design"
+      },
+      {
+        "name": "TastyBite-Backend",
+        "detail": "Spring Boot API with Gemini chat + Firestore",
+        "when": "Oct 2, 2026",
+        "lang": "Java",
+        "url": "https://github.com/Subha035/TastyBite-Backend"
+      }
+    ]
+  },
+  "leetcode": {
+    "totalSolved": 1158,
+    "easySolved": 632,
+    "mediumSolved": 386,
+    "hardSolved": 140,
+    "globalRank": 23171,
+    "javaSolved": 1082,
+    "mysqlSolved": 54,
+    "javascriptSolved": 13,
+    "contestRating": 1809,
+    "contestRanking": 71333,
+    "contestParticipants": 897632,
+    "contestsAttended": 7,
+    "contestHistory": [
+      1416,
+      1357,
+      1536,
+      1482,
+      1575,
+      1691,
+      1809
+    ],
+    "totalProblems": 4156,
+    "maxStreak": 63,
+    "activeDays": 321
+  },
+  "takeuforward": {
+    "profileUrl": "https://takeuforward.org/profile/subha035",
+    "dsaSolved": 147,
+    "dsaTotal": 1481,
+    "basic": 38,
+    "core": 93,
+    "pro": 16,
+    "contributions": 1747,
+    "activeDays": 325,
+    "bestStreak": 89
+  }
+}
