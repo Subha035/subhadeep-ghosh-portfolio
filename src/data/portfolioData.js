@@ -229,7 +229,7 @@ export const leetCodeData = {
     badges: 11,
     streakNote: "100-day, 200-day and Annual 2026 badges",
   },
-  languages: liveGh.languages?.length ? liveGh.languages : [
+  languages: [
     { name: "Java", count: liveLc.javaSolved ?? 1082 },
     { name: "MySQL", count: liveLc.mysqlSolved ?? 54 },
     { name: "JavaScript", count: liveLc.javascriptSolved ?? 13 },
